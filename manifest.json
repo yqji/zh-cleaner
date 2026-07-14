@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "Zhihu Cleaner",
+    "version": "1.0",
+    "description": "Remove right sidebar and reset Topstory main column class on Zhihu.",
+    "permissions": [
+        "activeTab"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.zhihu.com/*"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ],
+    "host_permissions": [
+        "http://www.zhihu.com/*",
+        "https://www.zhihu.com/*"
+    ]
+}
